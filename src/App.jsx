@@ -1,4 +1,5 @@
 import Header from './layout/Header.jsx'
+import Footer from './layout/Footer.jsx'
 
 function App() {
 
@@ -6,6 +7,7 @@ function App() {
   return (
     <>
       <Header />
+      <Footer />
     </>
   )
 }
