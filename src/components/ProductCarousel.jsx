@@ -34,7 +34,7 @@ const slides = [
   },
 ];
 
-export default function ProductCarousel() {
+export default function ProductCarousel({ height = "h-[500px] md:h-[850px]" }) {
   return (
     <Swiper
       style={{
@@ -50,7 +50,7 @@ export default function ProductCarousel() {
       {slides.map((slide) => (
         <SwiperSlide key={slide.id}>
           <div
-            className="relative h-[500px] md:h-[600px] bg-cover bg-[70%_center] md:bg-center flex items-center justify-center md:justify-start"
+            className={`relative ${height} bg-cover bg-[70%_center] md:bg-center flex items-center justify-center md:justify-start`}
             style={{ backgroundImage: `url(${slide.image})` }}
           >
             <div className="flex flex-col items-center md:items-start text-center md:text-left text-white px-10 md:px-24 max-w-[600px] gap-6">
