@@ -75,7 +75,11 @@ export default function HomePage() {
               the two major realms of Classical physics: Newtonian mechanics
             </p>
           </div>
-          <BlogCards />
+          <div className="flex flex-col items-center lg:flex-row lg:justify-center gap-4 mt-24">
+            <BlogCards />
+            <BlogCards />
+            <BlogCards />
+          </div>
         </div>
       </div>
     </div>

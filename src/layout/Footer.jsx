@@ -4,7 +4,7 @@ export default function Footer() {
   return (
     <footer>
       <div>
-        <div className="lg:flex lg:justify-between bg-[#FAFAFA] p-12 lg:px-24">
+        <div className="lg:flex lg:justify-between bg-[#FAFAFA] p-12 lg:px-24 mt-24">
           <a className="text-2xl text-[#252B42] font-bold">Bandage</a>
           <ul className="flex text-[#23A6F0] gap-4">
             <li>
