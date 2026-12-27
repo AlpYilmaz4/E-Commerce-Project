@@ -31,15 +31,8 @@ export default function HomePage() {
         <p className="text-[#737373] text-sm mt-2">
           Problems trying to resolve the conflict between
         </p>
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 p-4 lg:p-12 lg:mx-36">
-          <ProductCards />
-          <ProductCards />
-          <ProductCards />
-          <ProductCards />
-          <ProductCards />
-          <ProductCards />
-          <ProductCards />
-          <ProductCards />
+        <div className="lg:mx-36">
+          <ProductCards count={8} />
         </div>
         <div className="mt-16">
           <ProductCarousel height="h-[400px] md:h-[600px]" />
